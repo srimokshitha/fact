@@ -1,0 +1,18 @@
+<html> 
+<head> 
+<title>Factorial</title> 
+</head> 
+<body> 
+<button onclick="calculateFactorial()">Calculate Factorial</button> 
+<script> 
+function calculateFactorial() { 
+var n = prompt("Enter a number"); 
+var fact = 1; 
+for (var i = 1; i <= n; i++) { 
+fact = fact * i; 
+} 
+alert("The factorial of " + n + " is " + fact); 
+} 
+</script> 
+</body> 
+</html>
